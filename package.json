@@ -1,0 +1,22 @@
+{
+  "name": "miniapp-novelos",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "NovelOS 小说写作工作台 Mini App 独立包（后端与业务判定仍由 NovelOS FastAPI + SQLite 负责）",
+  "mcode": {
+    "schemaVersion": 2,
+    "miniApp": "./miniapp/miniapp.json"
+  },
+  "engines": {
+    "node": ">=23.6.0"
+  },
+  "scripts": {
+    "build": "npm --prefix app run build",
+    "typecheck": "npm --prefix app run typecheck",
+    "test": "node _test_api_error_detail.mjs && node _test_backend_manager.mjs && node _test_explicit_root_failclosed.mjs && node _test_host_composer.mjs",
+    "test:smoke": "node _smoke_miniapp.mjs",
+    "test:contract": "node _validate_package_contract.mjs",
+    "test:integration": "node _test_python_integration.mjs"
+  }
+}

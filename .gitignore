@@ -1,0 +1,22 @@
+# 依赖与构建中间产物（发布载荷 miniapp/client 必须入库）
+node_modules/
+app/dist/
+*.tsbuildinfo
+
+# 运行时数据 / 凭据 / 日志（绝不入库）
+.env
+.env.*
+*.log
+*.db
+*.db-*
+*.tmp
+*.mutant.*
+dirty/
+prefs.json
+backend-config.json
+host-model-audit.jsonl
+
+# 本机工作区与一次性产物
+.worktrees/
+evidence/
+publish/
